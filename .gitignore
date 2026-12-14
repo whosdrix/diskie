@@ -1,0 +1,9 @@
+build/
+.build/
+engine/target/
+engine/lib/
+.swiftpm/
+*.xcuserstate
+xcuserdata/
+DerivedData/
+.DS_Store

@@ -1,0 +1,5 @@
+module CDiskieEngine {
+    header "diskie_engine.h"
+    link "diskie_engine"
+    export *
+}
